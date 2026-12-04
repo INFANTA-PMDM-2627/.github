@@ -7,7 +7,6 @@
 **IES Infanta Elena · Galapagar**
 
 [![Curso](https://img.shields.io/badge/Curso-2%C2%BA%20DAM-6554C0?style=for-the-badge)](https://github.com/INFANTA-PMDM-2627)
-[![Android](https://img.shields.io/badge/Android-Kotlin%20%7C%20Compose-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
 [![Videojuegos](https://img.shields.io/badge/Videojuegos-Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
 [![Trabajo en equipo](https://img.shields.io/badge/Trabajo%20en%20equipo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/INFANTA-PMDM-2627)
 
@@ -29,21 +28,7 @@ El objetivo no es únicamente entregar un producto que funcione. También es apr
 
 ## Qué desarrollaremos
 
-La asignatura combina dos ámbitos de desarrollo. Las instrucciones, requisitos, entregas y rúbricas concretas se publicarán en el Aula Virtual y en los repositorios correspondientes.
-
-### Aplicaciones móviles
-
-Trabajaremos con **Kotlin** y **Jetpack Compose** para crear aplicaciones Android con una estructura clara y mantenible.
-
-Entre las tecnologías y conceptos que podremos aplicar se encuentran:
-
-- Interfaces declarativas con Jetpack Compose y Material 3.
-- Separación de responsabilidades y arquitectura MVVM.
-- `ViewModel` y gestión de estado con `StateFlow`.
-- Navegación entre pantallas con Navigation Compose.
-- Persistencia local con DataStore y Room, según los requisitos de cada proyecto.
-- Comunicación con servicios web mediante Retrofit, cuando proceda.
-- Pruebas, documentación y control de versiones con Git y GitHub.
+Las instrucciones, requisitos, entregas y rúbricas concretas se publicarán en el Aula Virtual y en los repositorios correspondientes.
 
 ### Videojuegos
 
